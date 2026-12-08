@@ -20,3 +20,4 @@ NBN Modem -> Laptop (Proxmox) -> OPNsensee VM -> Switch -> Home devices
 ### 08/12/2026
 - Downloaded Proxmox VE ISO
 - Flashed ISO to USB using Rufus (x64)
+- Disconnected broken screen and connected monitor via HDMI cable
